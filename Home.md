@@ -2,5 +2,5 @@ Welcome to the Zelp wiki!
 
 # Zelp Design Documents
 
-* Feature List
+* [Features](https://github.com/useNavigate/Zelp/wiki/Features#feature-list)
 
