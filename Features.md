@@ -39,4 +39,4 @@
 # User's Profile Page (1 day)
 >  * User can edit their profile page.
 
-# READ.ME (0.5 day)
+# READ.ME (1/2 day)
