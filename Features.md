@@ -11,7 +11,7 @@
 * Google Maps API integration to display a map on the business page.
 * Place markers on the map.
 
-#Business Page (2 days)
+# Business Page (2 days)
 * Render restaurant information.
    * Seed data population.
    * CSS business page styling.
