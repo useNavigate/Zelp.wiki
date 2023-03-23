@@ -1,16 +1,41 @@
-# Feature List
+# Hosting (1/2 day)
 
-Zelp, a Yelp clone, online platform where users can search for and review local businesses. It allows users to rate businesses on a five-star scale and write detailed reviews about their experiences.
+# User Authentication (3 days)
+* User authentication with basic HTML splash page and routes.
+* Sign up, sign in, and sign out functionality with simple rendering (without styles).
+  * Depending on the user's action, the website should redirect/render the user to the corresponding page.
+     * For example, a user cannot access the review or profile page unless they are logged in.
+* Demo user functionality.
+* User model creation.
+# Google Map (2 days)
+* Google Maps API integration to display a map on the business page.
+* Place markers on the map.
 
+#Business Page (2 days)
+* Render restaurant information.
+   * Seed data population.
+   * CSS business page styling.
 
-## Hosting (1/2 day)
+# Rating component - CRUD
 
-## User Authentication  (3 days)
-* User Auth / basic Splash page/ Routes 
-* Sign up / Sign in / Sign Out
-  * Depending on the action the website should redirect the user to the corresponding page 
-     * ex) user cannot have access to review or profile page unless they are logged in  
-     
-* Demo User
+* ⭐⭐⭐⭐⭐ rating system.
+  * Logged-in users can rate the restaurant.
+  * Overall rating graph component.
 
+* Review component.
+  * Logged-in users can write and delete reviews.
+  * Seed data population.
 
+* Review filtering.
+* Image slider.
+
+# Front Page (2 days)
+* Search/filter functionality.
+  * Google Maps API integration to get the user's current location.
+* Footer.
+* Categories.
+
+# User's Profile Page (1 day)
+ * User can edit their profile page.
+
+# READ.ME (0.5 day)
