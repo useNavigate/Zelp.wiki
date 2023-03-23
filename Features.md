@@ -1,8 +1,8 @@
 # Hosting (1/2 day)
 
 # User Authentication (3 days)
-* User authentication with basic HTML splash page and routes.
-* Sign up, sign in, and sign out functionality with simple rendering (without styles).
+* User authentication with splash pages and routes.
+* Sign up, sign in, and sign out functionality with rendering 
   * Depending on the user's action, the website should redirect/render the user to the corresponding page.
      * For example, a user cannot access the review or profile page unless they are logged in.
 * Demo user functionality.
