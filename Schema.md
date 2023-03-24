@@ -1,6 +1,6 @@
 # Postgres Database Schema
 
-## `USERS`
+## `users`
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | bigint    | not null, primary key     |
@@ -17,7 +17,7 @@
 + `has_many reviews`
 + `has_many reviews_businesses through reviews source:business` 
   
-## `BUSINESSES TABLE`
+## `business`
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
 | `id`           | bigint    | not null, primary key |
@@ -34,7 +34,7 @@
 + `has_many reviews`
 + `has_many reviewers through reviews source: user`
   
-## `REVIEWS TABLE`
+## `reviews`
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | `id`          | bigint    | not null, primary key          |
