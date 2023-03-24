@@ -51,4 +51,4 @@
 + `belongs_to user`
 + `belongs_to business`
 
-// We don't need a separate index for `chirp_id` or `user_id` because the first index adds it for us.
+// We don't need a separate index for `bussiness_id` or `user_id` because the first index adds it for us.
