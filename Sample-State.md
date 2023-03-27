@@ -1,0 +1,116 @@
+```js
+
+{
+  entities: {
+    users: {
+      1: {
+        id: 1,
+        username:"John Doh",
+        email:"johnD@gmail.com",
+        reviews:["29","12"],
+        reviewsBusinesses:["11","25"]
+      },
+      2: {
+        id: 2,
+        username:"Joseph Cui",
+        email:"cuSeph@yahoo.com",
+        reviews:["21","22"],
+        reviewsBusinesses:["11","25"]
+      },
+      3: {
+        id: 3,
+        username:"Ash Ketchum",
+        email:"ketchumAll@hotmail.com",
+        reviews:["7"],
+        reviewsBusinesses:["55"]
+      }
+    },
+    business: {
+      11: {
+        id: 11,
+        name: "Yummy Kitchen",
+        city:"New York City",
+        state:"New York",
+        zip_code:"11011",
+        phone_number:"123-456-7890",
+        price_range:"$$",
+        category:"thai",
+        reviews:["21","29"],
+        reviewers:["1","2"] 
+      },
+      25: {
+        id:25,
+        name: "Taco Let's Go",
+        city:"Queens",
+        state:"New York",
+        zip_code:"11333",
+        phone_number:"917-456-7890",
+        price_range:"$",
+        category:"Mexican",
+        reviews:["12","22"],
+        reviewers:["1","2"] 
+      },
+        55: {
+        id:55,
+        name: "Killa Pizza",
+        city:"Brooklyn",
+        state:"New York",
+        zip_code:"11555",
+        phone_number:"718-456-7890",
+        price_range:"$",
+        category:"Pizza",
+        reviews:["7"]
+        reviewers:["3"] 
+      }
+    },
+    reviews: {
+        7: {
+           id: 7, 
+           body: "Best restaurant ever ....",
+           rating:"5",
+           business_id:"55",
+           user_id:"3"
+        },
+         12: {
+           id: 12, 
+           body: "Best taco ever ....",
+           rating:"5",
+           business_id:"25",
+           user_id:"1"
+        },
+          21: {
+           id: 21, 
+           body: "I found a bug in my soup  ....",
+           rating:"1",
+           business_id:"11",
+           user_id:"2"
+        },
+          22: {
+           id: 22, 
+           body: "It was soso  ....",
+           rating:"3",
+           business_id:"25",
+           user_id:"2"
+        },
+         29: {
+           id: 29, 
+           body: "best soup ever! ....",
+           rating:"5",
+           business_id:"11",
+           user_id:"1"
+        },
+
+    }
+  },
+  ui: {
+    loading: true/false,
+    modal: true/false
+  },
+  errors: {
+    login: ["Incorrect username/password combination"],
+    chirpForm: ["Chirp body cannot be blank"],
+  },
+  session: { currentUserId: 25 }
+}
+
+```
