@@ -15,7 +15,10 @@
         username:"Karen Nerak",
         email:"mangerSummoner@netscape.com",
         reviews:["21","22"],
-        reviewsBusinesses:["11","25"]
+        reviewsBusinesses:["11","25"],
+        registeredBusinesses:[]
+
+
       },
       3: {
         id: 3,
@@ -28,7 +31,7 @@
     business: {
       11: {
         id: 11,
-        name: "Yummy Kitchen",
+        name: "Heaven's Kitchen",
         city:"New York City",
         state:"New York",
         zip_code:"11011",
@@ -37,7 +40,8 @@
         category:"thai",
         reviews:["21","29"],
         reviewers:["1","2"],
-        review_rating:4 
+        review_rating:5,
+        owner_id:1
 
       },
       25: {
@@ -99,7 +103,7 @@
         },
          29: {
            id: 29, 
-           body: "you are approved by me. this place is amazing, ....",
+           body: "This place is amazing, ....",
            rating:"5",
            business_id:"11",
            user_id:"1"
