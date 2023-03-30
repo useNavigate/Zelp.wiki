@@ -113,7 +113,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Comment body cannot be blank"],
+    commentForm: ["Comment body cannot be blank"],
   },
   session: { currentUserId: 25 }
 }
