@@ -36,7 +36,9 @@
         price_range:"$$",
         category:"thai",
         reviews:["21","29"],
-        reviewers:["1","2"] 
+        reviewers:["1","2"],
+        review_rating:4 
+
       },
       25: {
         id:25,
