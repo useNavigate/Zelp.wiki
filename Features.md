@@ -1,5 +1,5 @@
 # Feature List
-Welcome to Zelp! Our yelp clone application offers a platform where users can easily find and review their favorite businesses. Additionally, users can comment on existing reviews and even register their own businesses.
+Welcome to Zelp! a yelp clone application offers a platform where users can easily find and review their favorite businesses. Additionally, users can comment on existing reviews and even register their own businesses.
 
 ## 1. Hosting (1/2 day)
 
