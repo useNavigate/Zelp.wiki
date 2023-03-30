@@ -17,7 +17,7 @@
   * `BussinessForm`
 
 
-* `/search/business 
+* `/search/business` 
   * `BussinessCardsComponent`
 
 
