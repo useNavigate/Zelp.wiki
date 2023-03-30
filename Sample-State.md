@@ -48,7 +48,9 @@
         price_range:"$",
         category:"Mexican",
         reviews:["12","22"],
-        reviewers:["1","2"] 
+        reviewers:["1","2"],
+        review_rating:4.5
+ 
       },
         55: {
         id:55,
@@ -59,8 +61,9 @@
         phone_number:"718-456-7890",
         price_range:"$",
         category:"Pizza",
-        reviews:["7"]
-        reviewers:["3"] 
+        reviews:["7"],
+        reviewers:["3"], 
+        review_rating:3
       }
     },
     reviews: {
