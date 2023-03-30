@@ -13,7 +13,7 @@
       2: {
         id: 2,
         username:"Karen Nerak",
-        email:"igotThatHairCut@yahoo.com",
+        email:"mangerSummoner@yahoo.com",
         reviews:["21","22"],
         reviewsBusinesses:["11","25"]
       },
