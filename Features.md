@@ -1,42 +1,36 @@
-# Hosting (1/2 day)
+## 1. Hosting (1/2 day)
 
-# User Authentication (3 days)
-> * User authentication with splash pages and routes.
-> * Sign up, sign in, and sign out functionality with rendering 
->   * Depending on the user's action, the website should redirect/render the user to the corresponding page.
->      * For example, a user cannot access the review or profile page unless they are logged in.
-> * Demo user functionality.
-> * User model creation.
+## 2. New account creation, login, and guest/demo login functionality with splash page (3 days)
+* Allow users to use a demo login to access CRUD features.
+* Users can Sign up, sign in and log out 
+* Restrict certain features, such as writing reviews, to authenticated users only. Return error message on unsuccessful sign-in/sign-up attempts.
+* SignIn/SignUp Redirection: Redirect users to the corresponding page by clicking on the SignIn/SignUp button.
 
-# Google Map (2 days)
-> * Google Maps API integration to display a map on the business page.
-> * Place markers on the map.
 
-# Business Page (2 days)
-> * Render restaurant information.
->    * Seed data population.
->    * CSS business page styling.
+## 3. Implementing search results with location-based filters using integrated Google Maps (3 days)
+* Users can search for businesses using the search bar or filtering feature.
+* Users can view detailed profiles of businesses.
+* Users can enhance their search experience by viewing business locations on the map using the integrated Google Maps feature.
 
-> * Rating component - CRUD
+## 4. User rating and the comment feature (2.5 days)
 
-> * ⭐⭐⭐⭐⭐ rating system.
->   * Logged-in users can rate the restaurant.
->   * Overall rating graph component.
+* Users can rate restaurants and leave comments with CRUD functionality.
+* Logged-in users can write and delete reviews with CRUD functionality.
+* Ratings are displayed on an overall rating graph component.
+* Review filtering and image slider features are included.
+* Seed data population is provided to populate initial restaurant information.
 
-> * Review component.
->   * Logged-in users can write and delete reviews.
->   * Seed data population.
 
-> * Review filtering.
-> * Image slider.
+##  5. Bussiness Page (2.5 days)
+* Bussiness information is rendered based on seed data population.
+* Business page styling is applied using CSS.
+* Review and rating components are displayed and available with CRUD functionality.
+* Overall rating graph component is displayed.
+* Review filtering and image slider features are included.
 
-# Front Page (2 days)
-> * Search/filter functionality.
->   * Google Maps API integration to get the user's current location.
-> * Footer.
-> * Categories.
+## 6. User Profile Page (1 day)
+* Render all reviews left by the user.
+* Render all restaurants reviewed by the user.
+* Include filtering options for the reviews and restaurants.
 
-# User's Profile Page (1 day)
->  * User can edit their profile page.
-
-# READ.ME (1/2 day)
+## 7. READ.ME (1/2 day)
