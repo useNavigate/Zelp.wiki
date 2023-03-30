@@ -21,7 +21,7 @@
 * Seed data population is provided to populate initial restaurant information.
 
 
-##  5. Bussiness Page (2.5 days)
+##  5. Business Page (2.5 days)
 * Bussiness information is rendered based on seed data population.
 * Business page styling is applied using CSS.
 * Review and rating components are displayed and available with CRUD functionality.
@@ -32,5 +32,6 @@
 * Render all reviews left by the user.
 * Render all restaurants reviewed by the user.
 * Include filtering options for the reviews and restaurants.
+* User can register user's business 
 
 ## 7. READ.ME (1/2 day)
