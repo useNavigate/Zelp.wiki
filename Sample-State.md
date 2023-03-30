@@ -5,15 +5,15 @@
     users: {
       1: {
         id: 1,
-        username:"John Doh",
-        email:"johnD@gmail.com",
+        username:"Gordon Famsay",
+        email:"GFam@gmail.com",
         reviews:["29","12"],
         reviewsBusinesses:["11","25"]
       },
       2: {
         id: 2,
         username:"Karen Nerak",
-        email:"mangerSummoner@yahoo.com",
+        email:"mangerSummoner@netscape.com",
         reviews:["21","22"],
         reviewsBusinesses:["11","25"]
       },
@@ -99,7 +99,7 @@
         },
          29: {
            id: 29, 
-           body: "best soup ever! ....",
+           body: "This is so disgusting, ....",
            rating:"5",
            business_id:"11",
            user_id:"1"
