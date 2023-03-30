@@ -17,7 +17,7 @@
   * `BussinessForm`
 
 
-* `/search/business` 
+* `/search/business 
   * `BussinessCardsComponent`
 
 
@@ -30,4 +30,4 @@
   * `BusinessForm`
 
 * `/business/edit`
- * `BusinessForm`
+  * `BusinessForm`
