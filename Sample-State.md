@@ -93,13 +93,13 @@
           22: {
            id: 22, 
            body: "WHERE IS THE MANAGER?....",
-           rating:"3",
+           rating:"1",
            business_id:"25",
            user_id:"2"
         },
          29: {
            id: 29, 
-           body: "This is so disgusting, ....",
+           body: "you are approved by me. this place is amazing, ....",
            rating:"5",
            business_id:"11",
            user_id:"1"
