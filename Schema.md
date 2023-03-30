@@ -26,7 +26,7 @@
 | `state`        | string    | not null              |
 | `zip_code`     | string    | not null              |
 | `phone_number` | string    | not null              |
-| `price_range`  | string    | not null              |
+| `price_range`  | float     | not null              |
 | `category`     | string    | not null              |
 | `created_at`   | datetime  | not null              |
 | `updated_at`   | datetime  | not null              |
