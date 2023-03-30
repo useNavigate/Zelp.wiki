@@ -7,5 +7,5 @@ Welcome to the Zelp wiki!
 * [Schema](https://github.com/useNavigate/Zelp/wiki/Schema)
 
 * [Sample-State](https://github.com/useNavigate/Zelp/wiki/Sample-State)
-
-* [Backend](https://github.com/useNavigate/Zelp/wiki/Backend-Route)
+* [Frontend Routes](https://github.com/useNavigate/Zelp/wiki/Frontend-Routes)
+* [Backend Routes](https://github.com/useNavigate/Zelp/wiki/Backend-Route)
