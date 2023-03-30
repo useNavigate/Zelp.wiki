@@ -10,12 +10,14 @@ Welcome to Zelp! a yelp clone application offers a platform where users can easi
 * SignIn/SignUp Redirection: Redirect users to the corresponding page by clicking on the SignIn/SignUp button.
 
 
-## 3. Implementing search results with location-based filters using integrated Google Maps (3 days)
+## 3. Implementing search results  (3 days)
 * Users can search for businesses using the search bar or filtering feature.
 * Users can view detailed profiles of businesses.
+
+## 4. Search feature with location-based filters using integrated Google Maps
 * Users can enhance their search experience by viewing business locations on the map using the integrated Google Maps feature.
 
-## 4. User rating and the comment feature (2.5 days)
+## 5. User rating the comment feature (2.5 days)
 
 * Users can rate restaurants and leave comments with CRUD functionality.
 * Logged-in users can write and delete reviews with CRUD functionality.
@@ -24,17 +26,17 @@ Welcome to Zelp! a yelp clone application offers a platform where users can easi
 * Seed data population is provided to populate initial restaurant information.
 
 
-##  5. Business Page (2.5 days)
+##  6. Business Page (2.5 days)
 * Bussiness information is rendered based on seed data population.
 * Business page styling is applied using CSS.
 * Review and rating components are displayed and available with CRUD functionality.
 * Overall rating graph component is displayed.
 * Review filtering and image slider features are included.
 
-## 6. User Profile Page (1 day)
+## BONUS 7. User Profile Page (1 day)
 * Render all reviews left by the user.
 * Render all restaurants reviewed by the user.
 * Include filtering options for the reviews and restaurants.
 * User can register user's business 
 
-## 7. READ.ME (1/2 day)
+## 8. READ.ME (1/2 day)
