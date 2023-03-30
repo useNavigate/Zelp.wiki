@@ -12,8 +12,8 @@
       },
       2: {
         id: 2,
-        username:"Harry Potter",
-        email:"iwearGlasses@yahoo.com",
+        username:"Karen Nerak",
+        email:"igotThatHairCut@yahoo.com",
         reviews:["21","22"],
         reviewsBusinesses:["11","25"]
       },
@@ -92,7 +92,7 @@
         },
           22: {
            id: 22, 
-           body: "It was soso  ....",
+           body: "WHERE IS THE MANAGER?....",
            rating:"3",
            business_id:"25",
            user_id:"2"
