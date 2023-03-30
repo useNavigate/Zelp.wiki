@@ -12,8 +12,8 @@
       },
       2: {
         id: 2,
-        username:"Joseph Cui",
-        email:"cuSeph@yahoo.com",
+        username:"Harry Potter",
+        email:"iwearGlasses@yahoo.com",
         reviews:["21","22"],
         reviewsBusinesses:["11","25"]
       },
