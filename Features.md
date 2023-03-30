@@ -14,7 +14,7 @@ Welcome to Zelp! a yelp clone application offers a platform where users can easi
 * Users can search for businesses using the search bar or filtering feature.
 * Users can view detailed profiles of businesses.
 
-## 4. Search feature with location-based filters using integrated Google Maps
+## 4. Search feature with location-based filters using integrated Google Maps (1 day)
 * Users can enhance their search experience by viewing business locations on the map using the integrated Google Maps feature.
 
 ## 5. User rating the comment feature (2.5 days)
