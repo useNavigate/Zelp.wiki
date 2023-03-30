@@ -1,10 +1,10 @@
-* # SESSIONS
+ ## SESSIONS
 * `POST /api/session`
    - Creates a new session (login) with the provided email and password
 * `DELETE /api/session`
    - Destroys the current session (logout)
 
-* # USERS
+## USERS
 * `GET /api/users`
    - Returns a list of all users
 * `POST /api/users`
@@ -16,7 +16,7 @@
 * `DELETE /api/users/:id`
    - Deletes the user with the specified id
 
-* # BUSINESSES
+## BUSINESSES
 * `GET /api/businesses`
    - Returns a list of all businesses
 * `POST /api/businesses`
@@ -28,7 +28,7 @@
 * `DELETE /api/businesses/:id`
    - Deletes the business with the specified id
 
-* # REVIEWS
+## REVIEWS
 * `GET /api/reviews`
    - Returns a list of all reviews
 * `POST /api/reviews`
