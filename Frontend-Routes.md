@@ -7,8 +7,8 @@
   * `sessionForm`
 
 * `/search`
-  * `searchPage`
-  * `googleMap`
+  * `searchPageComponent`
+  * `googleMapComponent`
 
 * `/user`
   * `profilePageComponent`
