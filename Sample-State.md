@@ -8,7 +8,8 @@
         username:"Gordon Famsay",
         email:"GFam@gmail.com",
         reviews:["29","12"],
-        reviewsBusinesses:["11","25"]
+        reviewsBusinesses:["11","25"],
+        registeredBusinesses:[11]
       },
       2: {
         id: 2,
@@ -16,7 +17,7 @@
         email:"mangerSummoner@netscape.com",
         reviews:["21","22"],
         reviewsBusinesses:["11","25"],
-        registeredBusinesses:[]
+       
 
 
       },
