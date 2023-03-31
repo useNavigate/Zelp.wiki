@@ -33,7 +33,7 @@ Welcome to Zelp! a yelp clone application offers a platform where users can easi
 
 
 
-## 7. READ.ME (1/2 day)
+## 8. READ.ME (1/2 day)
 
 ## BONUS 7. User Profile Page (1 day)
 * Render all reviews left by the user.
