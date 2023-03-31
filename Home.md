@@ -2,6 +2,7 @@ Welcome to the Zelp wiki!
 
 # Zelp Design Documents
 
+* Live Link
 * [Features](https://github.com/useNavigate/Zelp/wiki/Features#feature-list)
 
 * [Schema](https://github.com/useNavigate/Zelp/wiki/Schema)
