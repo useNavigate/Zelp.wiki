@@ -13,22 +13,18 @@ Welcome to Zelp! a yelp clone application offers a platform where users can easi
 * Bussiness information is rendered based on seed data population.
 * Business page styling is applied using CSS.
 * Review and rating components are displayed and available with CRUD functionality.
-* Overall rating graph component is displayed.
-* Review filtering and image slider features are included.
 
 ## 4. Implementing search results  (3 days)
 * Users can search for businesses using the search bar or filtering feature.
 * Users can view detailed profiles of businesses.
 
 ## 5. Search feature with location-based filters using integrated Google Maps (1 day)
-* Users can enhance their search experience by viewing business locations on the map using the integrated Google Maps feature.
+* Users can enhance their search experience by viewing business locations on the map.
 
 ## 6. User rating the comment feature (2.5 days)
 
 * Users can rate restaurants and leave comments with CRUD functionality.
 * Logged-in users can write and delete reviews with CRUD functionality.
-* Ratings are displayed on an overall rating graph component.
-* Review filtering and image slider features are included.
 * Seed data population is provided to populate initial restaurant information.
 
 
